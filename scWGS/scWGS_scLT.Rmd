@@ -1,0 +1,31 @@
+# Visualize phylogenies and mutation assignments from Sequoia
+
+#TODO:
+```r
+# library(tidyverse)
+# library(ggtree)
+# library(ape)
+# library(tidytree)
+# library(treeio)
+# # Set figure options for proper resizing
+# options(repr.plot.width = 3.5, repr.plot.height = 3.5)  # For Jupyter notebooks
+# setwd('/Users/cossa/Desktop/projects/EMBO_course_2026/lineage_tracing')
+# 
+# 
+# L <- readRDS("scWGS/results/Patient_snv_assigned_to_tree.Rdata")
+# # Load sequoia results and mutation assignment data
+# NR_filtered<- read.table("scWGS/results/Patient_snv_NR_filtered_all.txt")
+# 
+# NV_filtered <- read.table("scWGS/results/Patient_snv_NV_filtered_all.txt")
+# 
+# filter_df <- read.table("scWGS/results/Patient_snv_filtering_all.txt")
+# 
+# NR_flt_nonzero=NR_filtered
+# NR_flt_nonzero[NR_flt_nonzero==0]=1
+# XY_chromosomal=grepl("X|Y",rownames(NR_filtered))
+# autosomal=!XY_chromosomal
+# 
+# genotype_bin[genotype_bin<VAF_absent]=0
+# genotype_bin[genotype_bin>=VAF_present]=1
+# genotype_bin[genotype_bin>0&genotype_bin<1]=0.5
+```

@@ -1,0 +1,18 @@
+{
+    
+    "scLT_system" : "Cas9",
+    "afm_input" : "/Users/cossa/Desktop/projects/EMBO_course_2026/lineage_tracing/Cas9/data/manifest.csv",
+    "path_meta" : null,
+    "output_folder" : "/Users/cossa/Desktop/projects/EMBO_course_2026/lineage_tracing/Cas9/results/",
+
+    "filtering": null,
+
+    "distance_metric" : "weighted_hamming",
+    "tree_algorithm" : "cassiopeia",
+    "cassiopeia_solver" : "UPMGA",
+    "n_boot_replicates" : 100,
+    "boot_strategy" : "feature_resampling",
+    "frac_char_resampling" : 0.8,
+    "support_method" : "tbe"
+
+}
