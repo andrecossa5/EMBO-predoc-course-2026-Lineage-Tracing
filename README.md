@@ -1,4 +1,4 @@
-# EMBO Course 2026: Single-Cell Lineage Tracing
+# EMBL predoc course 2026: Single-Cell Lineage Tracing  
 
 ## Overview
 
